@@ -1,0 +1,218 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+body{
+    background: #011627;
+}
+
+header{
+    height: auto;
+    width: 100%;
+    padding: 1rem;
+    border-bottom: 2px solid skyblue;
+    display: flex;
+    gap: 1rem;
+}
+
+header input{
+    width: 20%;
+    padding: .4rem;
+    border-radius: 7px;
+    border: 1px solid black;
+    font-size: 1rem;
+    padding-left: .5rem;
+    background: #1c273c ;
+    color: white;
+}
+
+header select{
+    background: #1c273c;
+    width: 15%;
+    font-size: 1rem;
+    padding: .4rem ;
+    color: white;
+    border-radius: 7px ;
+    cursor: pointer;
+}
+
+.innerselect{
+    background: #1c273c;
+    width: 40%;
+    font-size: 1rem;
+    padding: .4rem ;
+    color: white;
+    border-radius: 7px ;
+    cursor: pointer;
+}
+
+header select option{
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+#add{
+    background: #a8dadc;
+    padding: .4rem;
+    border-radius: 30px;
+    font-size: 1rem;
+    border: 1px solid black;
+    font-weight: 600;
+    cursor: pointer;
+    
+}
+
+#add:hover{
+    box-shadow:  0 0 12px 2px  #a8dadc;
+}
+
+#add i{
+
+    font-size: 1.3rem;
+}
+
+
+
+main{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+} 
+
+ul{
+    /* background: greenyellow; */
+    height: auto;
+    width: 100%;
+    padding: 1rem;
+    
+}
+
+main ul li{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1.2rem;
+    border-bottom: 2px solid rgb(38, 110, 138);
+    padding: 1rem;
+}
+
+.li-left{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.li-left i{
+    cursor: pointer;
+}
+
+.li-left p{
+    font-size: 1rem;
+    border: 1px solid white;
+    padding: .4rem .7rem;
+    background: #164a6b;
+    border-radius: 30px;
+}
+
+.btn-checklist{
+    font-size: 1.5rem;
+    border: 1px solid white;
+    padding: .4rem .7rem;
+    background: #164a6b;
+    border-radius: 30px;
+    color: greenyellow;
+}
+
+.btns{
+    padding: 1rem 0;
+    color: white;
+    display: none;
+}
+
+.edit{
+    background-color: rgb(177, 177, 28);
+    padding: .5rem .7rem;
+    border-radius: 7px;
+    border: none;
+    color: white;
+    font-size: 1.1rem;
+   
+}
+
+.del{
+    background-color: rgb(193, 38, 38);
+    padding: .5rem .7rem;
+    border-radius: 7px;
+    border: none;
+    color: white;
+    font-size: 1.1rem;
+    margin-left: .5rem;
+    
+}
+.close{
+    background: #164a6b ;
+    padding: .5rem .7rem;
+    border-radius: 7px;
+    border: none;
+    color: white;
+    font-size: 1.1rem;
+   margin-left: .5rem;
+}
+
+.undo{
+    background: plum ;
+    padding: .5rem .7rem;
+    border-radius: 7px;
+    border: none;
+    color: white;
+    font-size: 1.1rem;
+   margin-left: .5rem;
+}
+
+.Confirm{
+    background: greenyellow ;
+    padding: .5rem .7rem;
+    border-radius: 7px;
+    border: none;
+    color: white;
+    font-size: 1.1rem;
+   margin-left: .5rem;
+}
+
+#li-right i {
+    cursor: pointer;
+    color: #11517a;
+}
+
+.complete{
+    text-decoration: line-through;
+}
+
+
+.editinp{
+    width: 100%;
+    padding: .4rem;
+    border-radius: 7px;
+    border: 1px solid black;
+    font-size: 1rem;
+    padding-left: .5rem;
+    background: #1c273c ;
+    color: white;
+}
+
+img{
+    height: auto;
+    width: 20%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+   transform: translate(-50%,-50%)
+}
